@@ -1,0 +1,33 @@
+# StockWeigh Pro — Digital Drop
+
+> A commercial, browser-based tool for weight-based inventory estimates. Designed for electricians, installers, technicians, and workshops.
+
+- **Audience:** people who manage identical packaged parts or consumables, such as screws, wall plugs and cables.
+- **Workflow:** enter a known quantity and weigh a full package; later reweigh the same pack to estimate what remains. Local OCR may suggest label text and scale readings; confirm or correct them.
+- **Features:** stock history, low-stock thresholds, location and category organization, shopping lists, optional QR item shortcuts on the same browser/device, printable reports, approximate restock forecasts, JSON backup and restore, English/Greek interface.
+- **Pricing:** one free inventory registration with unlimited updates. Deleting it does not restore the allowance. Pro unlocks additional registrations for €9.90 once (no subscription).
+- **Limits:** remaining quantities and forecasts are estimates, not certified counts. Verify critical quantities independently. Confirm OCR values and g/kg units. Use identical materials and consistent packaging; unknown tare may overestimate stock. Forecasts require sufficient consistent readings (at least three over seven days).
+- **Privacy:** stock inventory data and OCR remain on-device in local browser storage. Internet is required for new item registration and Pro activation, not existing-item estimates. Export a backup. See privacy notice for trial/session and purchase information.
+- **Distribution:** public product documentation only. This is not a public source-code repository or an MCP server.
+
+## Official links
+
+- [Product](https://stockweigh.devs.surf/)
+- [App and free trial](https://stockweigh.devs.surf/app/)
+- [Purchase Pro (€9.90 once)](https://payhip.com/b/Ud7Gm)
+- [User guide](https://stockweigh.devs.surf/guide/)
+- [Showcase and screenshots](https://stockweigh.devs.surf/showcase/)
+- [36-second video](https://www.youtube.com/watch?v=_zaNythP8-k)
+- [Direct MP4](https://stockweigh.devs.surf/media/stockweigh-demo.mp4)
+- [Privacy](https://stockweigh.devs.surf/privacy/)
+- [Structured product metadata](product.json)
+
+## Actual app views
+
+- [Inventory dashboard](https://stockweigh.devs.surf/media/01-StockWeigh-Pro-inventory.jpg)
+- [Photograph and confirm](https://stockweigh.devs.surf/media/02-StockWeigh-Pro-ocr.jpg)
+- [Estimate remaining stock](https://stockweigh.devs.surf/media/03-StockWeigh-Pro-detail.jpg)
+- [Optional QR labels](https://stockweigh.devs.surf/media/04-StockWeigh-Pro-qr.jpg)
+- [Approximate restock forecast](https://stockweigh.devs.surf/media/05-StockWeigh-Pro-forecast.jpg)
+
+All views use synthetic demonstration stock, not customer records.
