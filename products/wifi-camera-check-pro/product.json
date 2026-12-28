@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "WiFi Camera Check Pro",
+  "alternateName": "Pre-Installation WiFi Survey",
+  "description": "Mobile-browser survey and documentation tool for CCTV and security-camera installers. Measure connection performance at proposed camera positions, attach site photos, compare connection-quality results and export a customer-facing PDF before installation.",
+  "url": "https://wifi-camera-check.devs.surf/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Supported mobile web browser",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Digital Drop",
+    "url": "https://payhip.com/DigitalDropHQ"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Free installation project",
+      "price": "0.00",
+      "priceCurrency": "EUR",
+      "url": "https://wifi-camera-check.devs.surf/",
+      "description": "One free installation project with multiple proposed points and one completed report."
+    },
+    {
+      "@type": "Offer",
+      "name": "Pro license",
+      "price": "9.90",
+      "priceCurrency": "EUR",
+      "url": "https://payhip.com/b/KQRqS",
+      "description": "One-time purchase to unlock further projects; activation key and quick-start instructions; no subscription."
+    }
+  ],
+  "featureList": [
+    "Document multiple proposed camera positions",
+    "Attach photos to planned installation points",
+    "Download and upload throughput",
+    "Latency",
+    "Jitter",
+    "Failed requests",
+    "Estimated connection quality index",
+    "A4 PDF customer report"
+  ],
+  "screenshot": [
+    {
+      "@type": "ImageObject",
+      "url": "https://wifi-camera-check.devs.surf/WiFi_Camera_Check_01_Photo.jpg",
+      "caption": "Actual app screen showing a location name and illustrative installation-point photo",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://wifi-camera-check.devs.surf/WiFi_Camera_Check_02_Measurements.jpg",
+      "caption": "Actual app screen showing verified example connection measurements, including download and upload",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://wifi-camera-check.devs.surf/WiFi_Camera_Check_03_Report.jpg",
+      "caption": "Actual exported example report with location photo and connection performance results",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://wifi-camera-check.devs.surf/WiFi_Camera_Check_04_Free_Trial.jpg",
+      "caption": "Actual app notice describing one free project",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "video": {
+    "@type": "VideoObject",
+    "name": "WiFi Camera Check Pro product demonstration",
+    "contentUrl": "https://wifi-camera-check.devs.surf/wifi-demo.mp4",
+    "embedUrl": "https://www.youtube.com/embed/AvDDsqaXZ9E",
+    "duration": "PT31.9S",
+    "description": "Official 31.9-second demonstration. Illustrative installation photo and actual demo readings."
+  },
+  "keywords": "CCTV installer, security camera pre-installation survey, Wi-Fi camera survey, Wi-Fi connection test, Wi-Fi quality, camera position survey, installer PDF report, network survey",
+  "subjectOf": [
+    {
+      "@type": "WebPage",
+      "url": "https://wifi-camera-check.devs.surf/showcase",
+      "name": "Official product showcase"
+    }
+  ],
+  "usageInfo": "The app screens the phone's HTTP Internet path and cannot directly measure Wi-Fi RSSI or guarantee installed camera performance. Photos, project records and reports stay on the device."
+}
