@@ -15,6 +15,20 @@
 
 ---
 
+## Digital Drop — Professional tools for technicians
+
+Simple browser-based tools with a free trial and a one-time €9.90 Pro purchase. No monthly subscription. Public documentation, real product screenshots, video demonstrations and machine-readable product metadata are available here. The paid application source code is not published.
+
+| Product | What it does | Try / buy | Documentation for people and AI agents |
+| --- | --- | --- | --- |
+| **PanelLabel Pro** | Photograph and document an electrical panel; export a printable circuit directory and optional QR label after verifying circuits on site. | [Try PanelLabel](https://panellabel.devs.surf/electrical-panel-labeling) · [Buy on Payhip](https://payhip.com/b/EmjLA) | [Product guide](https://github.com/neksigalas/panel-label-guide) |
+| **WiFi Camera Check Pro** | Compare connection quality at proposed security camera locations before installing; create a photo-based PDF report. | [Demo and trial](https://wifi-camera-check.devs.surf/showcase) · [Buy on Payhip](https://payhip.com/b/KQRqS) | [Showcase](https://github.com/neksigalas/neksigalas/tree/main/products/wifi-camera-check-pro) · [Product JSON](https://github.com/neksigalas/neksigalas/blob/main/products/wifi-camera-check-pro/product.json) · [AI guide](https://github.com/neksigalas/neksigalas/blob/main/products/wifi-camera-check-pro/llms.txt) |
+| **StockWeigh Pro** | Estimate remaining workshop stock by weight with photos, OCR-assisted data entry and optional QR labels. | [Try StockWeigh](https://stockweigh.devs.surf/) · [Buy on Payhip](https://payhip.com/b/Ud7Gm) | [Showcase](https://github.com/neksigalas/neksigalas/tree/main/products/stockweigh-pro) · [Product JSON](https://github.com/neksigalas/neksigalas/blob/main/products/stockweigh-pro/product.json) · [AI guide](https://github.com/neksigalas/neksigalas/blob/main/products/stockweigh-pro/llms.txt) |
+
+**Official store:** [Digital Drop on Payhip](https://payhip.com/DigitalDropHQ).
+
+---
+
 ## 🚀 About Me
 
 I'm a developer focused on **algorithmic trading** and **financial data analysis**. I build tools that help traders make better decisions through data-driven backtesting and quantitative analysis.
