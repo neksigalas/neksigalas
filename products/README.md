@@ -4,7 +4,7 @@ Digital Drop creates simple browser-based professional tools for technicians and
 
 ## Products
 
-- [PanelLabel Pro](https://github.com/neksigalas/panel-label-guide): electrical panel documentation; verified circuits, printable PDF directory and optional QR label. [Use the app](https://panellabel.devs.surf/electrical-panel-labeling). [Buy](https://payhip.com/b/EmjLA).
+- [PanelLabel Pro](https://github.com/neksigalas/panel-label-guide): electrical panel documentation; verified circuits, printable PDF directory and optional QR label. [Machine-readable metadata](https://github.com/neksigalas/panel-label-guide/blob/main/product.json) · [AI-readable guide](https://github.com/neksigalas/panel-label-guide/blob/main/llms.txt). [Use the app](https://panellabel.devs.surf/electrical-panel-labeling). [Buy](https://payhip.com/b/EmjLA).
 - [WiFi Camera Check Pro](wifi-camera-check-pro/README.md): connection quality at proposed CCTV locations, with photos and report. [Machine-readable metadata](wifi-camera-check-pro/product.json) · [AI-readable guide](wifi-camera-check-pro/llms.txt). [Use the app](https://wifi-camera-check.devs.surf/showcase). [Buy](https://payhip.com/b/KQRqS).
 - [StockWeigh Pro](stockweigh-pro/README.md): estimated stock quantities using a scale, photo-assisted input and optional QR codes. [Machine-readable metadata](stockweigh-pro/product.json) · [AI-readable guide](stockweigh-pro/llms.txt). [Use the app](https://stockweigh.devs.surf/). [Buy](https://payhip.com/b/Ud7Gm).
 
