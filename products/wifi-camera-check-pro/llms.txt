@@ -1,0 +1,22 @@
+# WiFi Camera Check Pro
+
+> Digital Drop's commercial pre-installation Wi-Fi connection survey and PDF reporting tool for CCTV installers and security-camera technicians.
+
+- Purpose: assess and document the phone's connection at planned camera mounting points before installation.
+- Features: location photos, multi-point projects, download/upload throughput, latency, jitter, failed requests, estimated connection-quality index, customer-facing A4 PDF.
+- Free trial: one installation project with multiple mounting points and one completed report.
+- Paid plan: €9.90 one-time on Payhip, no subscription. Includes activation key and quick-start instructions.
+- Runs in a supported mobile browser. Photos and records stay on the device.
+- Not a direct RSSI meter or heatmap; not a guarantee of camera performance. Validate the installed camera in its actual conditions.
+- This GitHub repository is a product showcase only; application source code is not distributed here.
+
+## Official resources
+
+- [Open the app and start a free project](https://wifi-camera-check.devs.surf/)
+- [Buy Pro (€9.90 once)](https://payhip.com/b/KQRqS)
+- [Official showcase with four 1200×900 mockups and video](https://wifi-camera-check.devs.surf/showcase)
+- [Official video demonstration](https://www.youtube.com/watch?v=AvDDsqaXZ9E)
+- [Original video (MP4)](https://wifi-camera-check.devs.surf/wifi-demo.mp4)
+- [Product metadata](product.json)
+- [Full product overview](README.md)
+- [Publisher contact](https://payhip.com/DigitalDropHQ/contact)
