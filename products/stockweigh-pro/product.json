@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "StockWeigh Pro",
+  "description": "Weight-based inventory estimates for electricians, installers, technicians and workshops, with local OCR, stock history, optional QR item shortcuts and restock planning.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web browser",
+  "inLanguage": [
+    "en",
+    "el"
+  ],
+  "url": "https://stockweigh.devs.surf/",
+  "downloadUrl": "https://stockweigh.devs.surf/app/",
+  "softwareHelp": "https://stockweigh.devs.surf/guide/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Digital Drop",
+    "url": "https://payhip.com/DigitalDropHQ"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "9.90",
+    "priceCurrency": "EUR",
+    "url": "https://payhip.com/b/Ud7Gm",
+    "description": "One-time Pro purchase unlocks additional inventory items; no subscription. Register one item free and update it as often as needed."
+  },
+  "featureList": [
+    "Known full-pack weight calibration",
+    "Approximate quantity estimates by weight in pieces or metres",
+    "Local OCR suggestions for labels and scale displays with user confirmation",
+    "Location and category organization",
+    "Stock thresholds and measurement history",
+    "Shopping list",
+    "Approximate restock forecasts when sufficient readings exist",
+    "Optional same-device QR item shortcuts",
+    "Printable report",
+    "Local browser storage and JSON backup/restore"
+  ],
+  "screenshot": [
+    {
+      "@type": "ImageObject",
+      "name": "Inventory dashboard",
+      "contentUrl": "https://stockweigh.devs.surf/media/01-StockWeigh-Pro-inventory.jpg",
+      "width": 1200,
+      "height": 1200,
+      "caption": "Real app screen with synthetic demonstration stock; commercial version has license controls."
+    },
+    {
+      "@type": "ImageObject",
+      "name": "Photograph and confirm",
+      "contentUrl": "https://stockweigh.devs.surf/media/02-StockWeigh-Pro-ocr.jpg",
+      "width": 1200,
+      "height": 1200,
+      "caption": "Real app screen with synthetic demonstration stock; commercial version has license controls."
+    },
+    {
+      "@type": "ImageObject",
+      "name": "Estimate remaining stock",
+      "contentUrl": "https://stockweigh.devs.surf/media/03-StockWeigh-Pro-detail.jpg",
+      "width": 1200,
+      "height": 1200,
+      "caption": "Real app screen with synthetic demonstration stock; commercial version has license controls."
+    },
+    {
+      "@type": "ImageObject",
+      "name": "Optional QR labels",
+      "contentUrl": "https://stockweigh.devs.surf/media/04-StockWeigh-Pro-qr.jpg",
+      "width": 1200,
+      "height": 1200,
+      "caption": "Real app screen with synthetic demonstration stock; commercial version has license controls."
+    },
+    {
+      "@type": "ImageObject",
+      "name": "Approximate restock forecast",
+      "contentUrl": "https://stockweigh.devs.surf/media/05-StockWeigh-Pro-forecast.jpg",
+      "width": 1200,
+      "height": 1200,
+      "caption": "Real app screen with synthetic demonstration stock; commercial version has license controls."
+    }
+  ],
+  "subjectOf": {
+    "@type": "VideoObject",
+    "name": "StockWeigh Pro | Count Workshop Inventory by Weight",
+    "description": "Authentic app walkthrough using synthetic demonstration stock.",
+    "duration": "PT36S",
+    "thumbnailUrl": "https://stockweigh.devs.surf/media/01-StockWeigh-Pro-inventory.jpg",
+    "contentUrl": "https://stockweigh.devs.surf/media/stockweigh-demo.mp4",
+    "url": "https://www.youtube.com/watch?v=_zaNythP8-k"
+  },
+  "keywords": "stock counting by weight, weigh inventory, electrician workshop inventory, screw quantity estimator, consumables, wall plugs, cable, QR inventory, restock planning",
+  "isAccessibleForFree": false,
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Free trial",
+      "value": "One inventory item free with unlimited updates; deleting it does not restore the registration allowance."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Data handling",
+      "value": "Inventory records and OCR processing remain on the device; internet required for new item registration and license verification; see privacy notice."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Limitations",
+      "value": "Estimates are approximate, not certified counts. Verify critical quantities and confirm OCR, units and packaging consistency."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Public showcase",
+      "value": "https://stockweigh.devs.surf/showcase/"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Privacy notice",
+      "value": "https://stockweigh.devs.surf/privacy/"
+    }
+  ]
+}
