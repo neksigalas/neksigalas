@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Service Reminder Pro",
+  "description": "Appointment and client-history organizer for independent professionals, technicians and service businesses.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web browser",
+  "inLanguage": [
+    "en",
+    "el"
+  ],
+  "url": "https://service-reminder.devs.surf/",
+  "downloadUrl": "https://service-reminder.devs.surf/app/",
+  "softwareHelp": "https://service-reminder.devs.surf/guide/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Digital Drop",
+    "url": "https://payhip.com/DigitalDropHQ"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "9.90",
+    "priceCurrency": "EUR",
+    "url": "https://payhip.com/b/tATYa",
+    "description": "Save one distinct appointment free, with edits and history included. Deleting the free appointment does not grant another free appointment. Pro unlocks additional appointments. One-time payment, no subscription."
+  },
+  "featureList": [
+    "Appointment scheduling and client history",
+    "Optional phone and email on creation and editing",
+    "In-app due and overdue reminders",
+    "Job notes, status and one compressed photo",
+    "Daily progress and subtle mascot animation",
+    "Local browser storage with JSON backup and restore",
+    "English and Greek interface with iPhone and Android installation instructions"
+  ],
+  "screenshot": [
+    {
+      "@type": "ImageObject",
+      "name": "Actual appointment schedule",
+      "contentUrl": "https://service-reminder.devs.surf/media/schedule.jpg",
+      "caption": "Actual app or sample output with fictional demonstration data."
+    },
+    {
+      "@type": "ImageObject",
+      "name": "Actual appointment detail",
+      "contentUrl": "https://service-reminder.devs.surf/media/detail.jpg",
+      "caption": "Actual app or sample output with fictional demonstration data."
+    }
+  ],
+  "keywords": "appointment reminder organizer, client service history, maintenance appointments, technician scheduling, job tracking, workshop reminders",
+  "isAccessibleForFree": false,
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Free trial",
+      "value": "Save one distinct appointment free, with edits and history included. Deleting the free appointment does not grant another free appointment. Pro unlocks additional appointments."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Limitations and privacy",
+      "value": "Reminders appear inside the app when it is open. No automatic email, SMS, background push, customer account or cloud sync. Export backups before clearing browser storage or changing devices. Internet is required for new registrations and Payhip license activation."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Showcase",
+      "value": "https://service-reminder.devs.surf/showcase/"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Privacy",
+      "value": "https://service-reminder.devs.surf/privacy/"
+    }
+  ]
+}
