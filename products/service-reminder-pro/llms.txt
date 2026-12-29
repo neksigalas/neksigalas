@@ -1,0 +1,25 @@
+# Service Reminder Pro — Digital Drop
+
+> Appointment and client-history organizer for independent professionals, technicians and service businesses.
+
+- Workflow: Schedule jobs, keep notes and compressed job photos, and see reminders and client information in one practical workspace. Phone and email are optional reference fields; users contact clients themselves.
+- Features: Appointment scheduling and client history; Optional phone and email on creation and editing; In-app due and overdue reminders; Job notes, status and one compressed photo; Daily progress and subtle mascot animation; Local browser storage with JSON backup and restore; English and Greek interface with iPhone and Android installation instructions.
+- Trial: Save one distinct appointment free, with edits and history included. Deleting the free appointment does not grant another free appointment. Pro unlocks additional appointments.
+- Pricing: €9.90 one-time Payhip license, no monthly subscription.
+- Limitations and privacy: Reminders appear inside the app when it is open. No automatic email, SMS, background push, customer account or cloud sync. Export backups before clearing browser storage or changing devices. Internet is required for new registrations and Payhip license activation.
+- Distribution: product showcase only; no application source, private data, API or MCP server.
+
+## Official links
+
+- [Product](https://service-reminder.devs.surf/)
+- [App and free trial](https://service-reminder.devs.surf/app/)
+- [Purchase Pro](https://payhip.com/b/tATYa)
+- [User guide](https://service-reminder.devs.surf/guide/)
+- [Sample and screenshots](https://service-reminder.devs.surf/showcase/)
+- [Privacy](https://service-reminder.devs.surf/privacy/)
+- [Structured metadata](product.json)
+
+## Actual product media
+
+- [Actual appointment schedule](https://service-reminder.devs.surf/media/schedule.jpg)
+- [Actual appointment detail](https://service-reminder.devs.surf/media/detail.jpg)
