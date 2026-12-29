@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "EquipmentPassport Pro",
+  "description": "Digital equipment passports for technicians, maintenance professionals and installers. Document machines with photographs, nameplate data and maintenance records, and generate a professional PDF.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web browser",
+  "inLanguage": [
+    "en",
+    "el"
+  ],
+  "url": "https://equipmentpassport.devs.surf/",
+  "downloadUrl": "https://equipmentpassport.devs.surf/app/",
+  "softwareHelp": "https://equipmentpassport.devs.surf/guide/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Digital Drop",
+    "url": "https://payhip.com/DigitalDropHQ"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "9.90",
+    "priceCurrency": "EUR",
+    "url": "https://payhip.com/b/5Xuop",
+    "description": "Save one distinct equipment passport free, with editing, service history and PDF export included. Deleting the trial record does not grant another free registration. Pro unlocks additional passports. One-time payment, no subscription."
+  },
+  "featureList": [
+    "Full equipment photo plus separate cropped nameplate image",
+    "On-device OCR suggestions with manual review and correction",
+    "Installation, warranty and service records",
+    "Professional PDF export and optional record-identifying QR",
+    "Local storage and JSON backup/restore",
+    "English and Greek interface with iPhone and Android installation instructions"
+  ],
+  "screenshot": [
+    {
+      "@type": "ImageObject",
+      "name": "Actual report preview",
+      "contentUrl": "https://equipmentpassport.devs.surf/media/EquipmentPassport-Pro-Cover.jpg",
+      "caption": "Actual app or sample output with fictional demonstration data."
+    },
+    {
+      "@type": "ImageObject",
+      "name": "Sample PDF with equipment and nameplate",
+      "contentUrl": "https://equipmentpassport.devs.surf/media/EquipmentPassport-Pro-Report.jpg",
+      "caption": "Actual app or sample output with fictional demonstration data."
+    }
+  ],
+  "keywords": "equipment passport, equipment maintenance, nameplate OCR, equipment documentation, technician handover PDF, field service records",
+  "isAccessibleForFree": false,
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Free trial",
+      "value": "Save one distinct equipment passport free, with editing, service history and PDF export included. Deleting the trial record does not grant another free registration. Pro unlocks additional passports."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Limitations and privacy",
+      "value": "OCR may misread, omit, or fail to recognize details; confirm all values against the original equipment. A passport is documentation, not a safety certificate or verification of compliance. QR does not expose customer data online. Photos and records remain device-local; back up before clearing browser data or switching devices. Internet is required for new registrations and license activation."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Showcase",
+      "value": "https://equipmentpassport.devs.surf/#sample"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Privacy",
+      "value": "https://equipmentpassport.devs.surf/privacy/"
+    }
+  ]
+}
