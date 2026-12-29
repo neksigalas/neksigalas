@@ -1,0 +1,25 @@
+# EquipmentPassport Pro — Digital Drop
+
+> Digital equipment passports for technicians, maintenance professionals and installers. Document machines with photographs, nameplate data and maintenance records, and generate a professional PDF.
+
+- Workflow: Create an equipment passport with the overall machine photo and a magnified view of its nameplate. Review OCR suggestions; correct uncertain details and record site, installation, warranty and service visits.
+- Features: Full equipment photo plus separate cropped nameplate image; On-device OCR suggestions with manual review and correction; Installation, warranty and service records; Professional PDF export and optional record-identifying QR; Local storage and JSON backup/restore; English and Greek interface with iPhone and Android installation instructions.
+- Trial: Save one distinct equipment passport free, with editing, service history and PDF export included. Deleting the trial record does not grant another free registration. Pro unlocks additional passports.
+- Pricing: €9.90 one-time Payhip license, no monthly subscription.
+- Limitations and privacy: OCR may misread, omit, or fail to recognize details; confirm all values against the original equipment. A passport is documentation, not a safety certificate or verification of compliance. QR does not expose customer data online. Photos and records remain device-local; back up before clearing browser data or switching devices. Internet is required for new registrations and license activation.
+- Distribution: product showcase only; no application source, private data, API or MCP server.
+
+## Official links
+
+- [Product](https://equipmentpassport.devs.surf/)
+- [App and free trial](https://equipmentpassport.devs.surf/app/)
+- [Purchase Pro](https://payhip.com/b/5Xuop)
+- [User guide](https://equipmentpassport.devs.surf/guide/)
+- [Sample and screenshots](https://equipmentpassport.devs.surf/#sample)
+- [Privacy](https://equipmentpassport.devs.surf/privacy/)
+- [Structured metadata](product.json)
+
+## Actual product media
+
+- [Actual report preview](https://equipmentpassport.devs.surf/media/EquipmentPassport-Pro-Cover.jpg)
+- [Sample PDF with equipment and nameplate](https://equipmentpassport.devs.surf/media/EquipmentPassport-Pro-Report.jpg)
